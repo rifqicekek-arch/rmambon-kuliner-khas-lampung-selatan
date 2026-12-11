@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesan dan Kesan - Rasa Lampung Selatan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo">RM<span>AMBON</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false">&#9776;</button>
+    <nav class="nav" id="nav">
+      <a href="index.html">Beranda</a>
+      <a href="kuliner.html">Kuliner</a>
+      <a href="seruit.html">Tradisi Nyeruit</a>
+      <a href="tentang.html">Tentang</a>
+      <a href="forum.html">Forum</a>
+      <a href="pesan-kesan.html" aria-current="page">Pesan &amp; Kesan</a>
+      <a href="sitemap.html">Sitemap</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <h1 class="page-title">Pesan dan Kesan</h1>
+      <div class="form-layout">
+        <form class="content-card form-card" id="messageForm">
+          <h2>Sampaikan Pesan Anda</h2>
+          <label for="messageName">Nama</label>
+          <input id="messageName" name="name" type="text" required maxlength="50" placeholder="Nama Anda">
+          <label for="messageText">Pesan atau kesan</label>
+          <textarea id="messageText" name="message" required maxlength="500" rows="5" placeholder="Tuliskan pesan dan kesan Anda..."></textarea>
+          <button class="btn" type="submit">Simpan Pesan</button>
+        </form>
+
+        <div class="content-card">
+          <h2>Kumpulan Pesan</h2>
+          <div id="messageList" class="comment-list"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Rasa Lampung Selatan</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

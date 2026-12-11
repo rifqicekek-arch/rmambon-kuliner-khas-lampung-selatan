@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forum Komentar - Rasa Lampung Selatan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo">RM<span>AMBON</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false">&#9776;</button>
+    <nav class="nav" id="nav">
+      <a href="index.html">Beranda</a>
+      <a href="kuliner.html">Kuliner</a>
+      <a href="seruit.html">Tradisi Nyeruit</a>
+      <a href="tentang.html">Tentang</a>
+      <a href="forum.html" aria-current="page">Forum</a>
+      <a href="pesan-kesan.html">Pesan &amp; Kesan</a>
+      <a href="sitemap.html">Sitemap</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <h1 class="page-title">Forum Komentar</h1>
+      <div class="form-layout">
+        <form class="content-card form-card" id="commentForm">
+          <h2>Tulis Komentar</h2>
+          <label for="commentName">Nama</label>
+          <input id="commentName" name="name" type="text" required maxlength="50" placeholder="Nama Anda">
+          <label for="commentText">Komentar</label>
+          <textarea id="commentText" name="comment" required maxlength="500" rows="5" placeholder="Bagikan pendapat Anda..."></textarea>
+          <button class="btn" type="submit">Kirim Komentar</button>
+        </form>
+
+        <div class="content-card">
+          <h2>Diskusi Pengunjung</h2>
+          <div id="commentList" class="comment-list"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Rasa Lampung Selatan</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

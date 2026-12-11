@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kuliner - Rasa Lampung Selatan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo">RM<span>AMBON</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false">&#9776;</button>
+    <nav class="nav" id="nav">
+      <a href="index.html">Beranda</a>
+      <a href="kuliner.html" aria-current="page">Kuliner</a>
+      <a href="seruit.html">Tradisi Nyeruit</a>
+      <a href="tentang.html">Tentang</a>
+      <a href="forum.html">Forum</a>
+      <a href="pesan-kesan.html">Pesan &amp; Kesan</a>
+      <a href="sitemap.html">Sitemap</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <h1 class="page-title">Daftar Makanan Khas</h1>
+      <div class="controls">
+        <div class="filters">
+          <button class="filter active" data-filter="semua">Semua</button>
+          <button class="filter" data-filter="lauk">Lauk</button>
+          <button class="filter" data-filter="camilan">Camilan</button>
+          <button class="filter" data-filter="olahan">Olahan</button>
+        </div>
+        <input type="search" id="search" placeholder="Cari makanan..." aria-label="Cari makanan">
+      </div>
+      <div class="grid" id="foodGrid"></div>
+      <p class="empty" id="empty" hidden>Makanan tidak ditemukan.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Rasa Lampung Selatan</p>
+  </footer>
+
+  <dialog class="modal" id="modal">
+    <h3 id="modalTitle"></h3>
+    <p id="modalDesc"></p>
+    <p><strong>Bahan utama:</strong> <span id="modalMix"></span></p>
+    <button class="btn" id="modalClose">Tutup</button>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
